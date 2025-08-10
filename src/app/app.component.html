@@ -1,0 +1,9 @@
+<section class="container">
+    @if(!store.loading()) {
+        <app-todo-list />
+    }
+    @else {
+        <mat-spinner />
+    }
+
+</section>
